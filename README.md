@@ -37,3 +37,12 @@ Adopted December 14, 2026. This is a design-stage charter and is **unvalidated**
 ## License
 
 © 2026 Beyond Frontier AI. **All rights reserved.** This repository is published for reading and reference only. No open-source or other license is granted, and no rights to copy, modify, distribute, or use this material are conveyed by its publication here.
+
+
+## Resources
+
+- Beyond Frontier AI: https://truhumanopintel.org/beyond-frontier-ai
+- Lexicon: https://truhumanopintel.org/lexicon
+- About: https://truhumanopintel.org/about
+- Sovereignty Audit: https://truhumanopintel.org/sovereignty-audit
+- Identity Literacy: https://truhumanopintel.org/identity-literacy
