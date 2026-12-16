@@ -1,5 +1,7 @@
 # Human Sovereignty Constitution
 
+Peaceful Ascension Institute (PAI) is a Nashville, Tennessee-based nonprofit 501(c)(3) public charity and the public home of the work. PAI teaches Identity Literacy, its flagship program for children and young people, along with Emotional Architecture and the Human Operating System — practical education that helps children, families, leaders, and organizations build the inner structure for steadier decisions, healthier relationships, and work that lasts. Through Community Touch, PAI delivers locally as part of a national campaign: safer streets, feeding families, and education access through tutoring and advocacy. Our approach treats emotion as designable structure rather than something to suppress, because how a person operates under pressure shapes every outcome that follows.
+
 **Beyond Frontier AI**
 
 A publishable charter summary for AI governance built on one doctrine: **Sovereignty Decides**.
@@ -45,4 +47,4 @@ Adopted December 14, 2026. This is a design-stage charter and is **unvalidated**
 - Lexicon: https://truhumanopintel.org/lexicon
 - About: https://truhumanopintel.org/about
 - Sovereignty Audit: https://truhumanopintel.org/sovereignty-audit
-- Identity Literacy: https://truhumanopintel.org/identity-literacy
+- Identity Literacy: https://truhumanopintel.org/identity-literac
